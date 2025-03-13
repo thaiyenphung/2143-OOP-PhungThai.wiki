@@ -1,24 +1,24 @@
-Welcome to the Object Oriented Programming wiki!
+# Welcome to the Object Oriented Programming wiki!
+Name: Phung Thai\
+Class: 2143 OOP - Spring 2025
+
+# Definitions
 
 ## Classes
-> **A class** is a data type that encapsulates (insert link for encapsulation) data and the functions (methods) that manipulate them together. Classes have accessed levels (private, protected, public) that control what can be accessed and modified outside the class. A class does not allocate memory but is just being defined, but an instance of a class (an object) does allocate memory. 
+> A ***class*** is a data type that [_encapsulates_](#encapsulation) data and the functions (methods) that manipulate them together. Classes have accessed levels _(private, protected, public)_ that control what can be accessed and modified outside the class. A class does not allocate memory but is just being defined, but an instance of a class (an object) does allocate memory. 
 
-> **Example:**\
-The Car class has three attributes (data members): brand, model, and year.\
-It includes a constructor to initialize these values.\
-A member function printInfo() prints the car's details.
-
+> **Example:**
 ```ruby
 #include <iostream>
 using namespace std;
 
 class Car 
 {
-public:
+private
     string brand;  // Car brand
     string model;  // Car model
     int year;      // Manufacturing year
-
+public:
     // Constructor to initialize car details
     Car(string b, string m, int y) 
     {
@@ -37,7 +37,7 @@ public:
 
 
 ## Objects
-> An **object** is an instance of a class. It represents a real-world entity with unique values for its attributes and can perform actions through methods.
+> An ***object*** is an _instance_ of a class. It represents a real-world entity with unique values for its attributes and can perform actions through methods.
 
 > **Example**:
 
@@ -64,15 +64,15 @@ int main()
 
 
 ## Instance Variables
-> **Instance variables** are attributes that belong to an object and hold its state. Each object has its own copy of instance variables.
+> ***Instance variables*** are attributes that belong to an object and hold its state. Each object has its own copy of instance variables.
 
 
 ## Member Variables
-> **Member variables** are variables defined within a class. They can be instance variables (specific to an object) or class variable (share among all objects of the class).
+> ***Member variables*** are variables defined within a class. They can be instance variables (specific to an object) or class variables (shared among all objects of the class).
 
 
 ## Class Variables
-> A **class variable**, also known as a static member variable, is a variable that is shared among all instances (objects) of a class. It contrasts with instance variables, where each object has its own separate copy. Class variables are declared using the static keyword within the class definition, but outside any member function or constructor.\
+> A ***class variable***, also known as a _static member variable_, is a variable that is shared among all instances (objects) of a class. It contrasts with instance variables, where each object has its own separate copy. Class variables are declared using the static keyword within the class definition, but outside any member function or constructor.
 
 > **Example:**
 
@@ -89,7 +89,7 @@ int Counter::count = 0;
 
 
 ## Static Methods
-> **Static methods** belong to the class rather than an instance. They can be accessed without creating an object.
+> ***Static methods*** belong to the class rather than an instance. They can be accessed without creating an object.
 
 > **Example**:
 ```
@@ -97,7 +97,7 @@ insert code here
 ```
 
 ## Constructors 
-> A **constructor** is a special function that initializes an object when it is created. It has the same name as the class and does not have a return type. The three main types of constructors are:\
+> A ***constructor*** is a special function that initializes an object when it is created. It has the same name as the class and does not have a return type. The three main types of constructors are:\
 > 1. **Default constructor (not parameterized):**\
 Has no parameters and is used to assign default values to member variables.\
 > 2. **Parameterized constructor:**\
@@ -107,9 +107,9 @@ Creates a copy of another instance of a class.
 
 
 ## Destructor
-> A **destructor** is a special function called automatically when an object is destroyed. 
+> A ***destructor*** is a special function called automatically when an object is destroyed. 
 > - It is used for cleaning up resources (like memory, files, or network connections).
-> - It has the same name as the class prefixed with ~.
+> - It has the same name as the class prefixed with **~**.
 > - It takes on parameters and has no return type.
 
 **Example:**
@@ -128,11 +128,11 @@ int main() {
 ```
 
 ## Encapsulation
-> **Encapsulation** is the bundling of data (variables) and the methods (functions) that operate on that data into a single unit, often a class, and controlling access to that data. A key aspect of encapsulation is restricting direct access to the internal data (variables) of an object. This is often achieved by making data members private or protected, meaning they can only be accessed from within the class itself or its subclasses. 
+> ***Encapsulation*** is the bundling of data (variables) and the methods (functions) that operate on that data into a single unit, often a class, and controlling access to that data. A key aspect of encapsulation is restricting direct access to the internal data (variables) of an object. This is often achieved by making data members private or protected, meaning they can only be accessed from within the class itself or its subclasses. 
 
 
 ## Inheritance
-> **Inheritance** allows a new class (called a subclass or derived class) to acquire properties and behaviors from an existing class (parent class or superclass). This promotes code reusability and hierarchy structuring.
+> ***Inheritance*** allows a new class (called a subclass or derived class) to acquire properties and behaviors from an existing class (parent class or superclass). This promotes code reusability and hierarchy structuring.
 > - Subclass can reuse the data and methods of superclass.
 > - Changes made in the superclass will automatically apply to the superclass.
 
@@ -160,7 +160,7 @@ int main()
 ```
 
 ## Polymorphism 
-> **Polymorphism** means "many forms" and refers to the ability of different classes to respond to the same method call in a way appropriate to their type. There are two primary types of polymorphism:
+> ***Polymorphism*** means "many forms" and refers to the ability of different classes to respond to the same method call in a way appropriate to their type. There are two primary types of polymorphism:
 > 1. Compile-Time Polymorphism (Static Polymorphism):\
 Achieved through method overloading (same method name with different parameter lists) and operator overloading (insert link). The decision about which method to call its made at compile time.
 > 2. Run-Time Polymorphism (Dynamic Polymorphism)
