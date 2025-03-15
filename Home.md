@@ -4,8 +4,7 @@ Class: 2143 OOP - Spring 2025
 
 # Definitions
 
-# Classes
-## Definition
+## Classes
 > A ***class*** is a data type that [_encapsulates_](#encapsulation) data and the functions (methods) that manipulate them together. Classes have accessed levels _(private, protected, public)_ that control what can be accessed and modified outside the class. A class does not allocate memory but is just being defined, but an instance of a class (an object) does allocate memory. 
 
 > **Example:**
