@@ -1,6 +1,7 @@
+<ins>**Definition:**
 > ***Instance variables***, also known as member variables or non-static data members, are variables that are associated with a specific object (instance) of a class. Each object of the class has its own independent copy of the instance variables. 
 
-> **<ins>Example `code`:**
+**<ins>Example `code`:**
 ```c++
 class Car 
 {
