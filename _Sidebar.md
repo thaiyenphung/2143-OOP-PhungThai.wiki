@@ -1,5 +1,7 @@
 # [Home](Home)
-## Topics
-### [Classes](Classes)
-- [Access Specifiers (Public, Private, Protected)](Classes#Access-Modifiers-(Public,-Private,-Protected))
-- [Methods (aka Member Functions)](Classes#Methods-(or-Member-Functions))
+
+## Classes
+- [Access Specifiers](Access-Specifiers#classes)
+  - [Abstraction using Classes](Abstraction#abstraction-using-classes)
+  - [Abstraction in Header Files](Abstraction#abstraction-in-header-files)
+  - [Abstraction using Access Specifiers](Abstraction#abstraction-using-access-specifiers)
