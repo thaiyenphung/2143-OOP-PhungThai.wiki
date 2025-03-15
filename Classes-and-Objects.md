@@ -6,7 +6,7 @@
 ---
 > ![classes syntax](https://media.geeksforgeeks.org/wp-content/cdn-uploads/Classes-and-Objects-in-C.png)
 ---
-<ins>**Example `code`**</ins>:
+<ins>**Example `code`**:
 ```C++
 // Define a class named Car
 class Car 
