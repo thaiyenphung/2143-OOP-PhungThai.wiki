@@ -2,7 +2,7 @@
 
 - ***Encapsulation*** is one of the core principles of object-oriented programming. It refers to the bundling of data (attributes) and [methods](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Methods) (functions) that operate on that data into a single unit, or [class](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Classes-and-Objects), while restricting direct access to some of the object’s components. This is typically achieved by using [access specifiers](#access-specifiers) like `private, protected, and public`.
 
-<ins>**Key Points of Encapsulation:**
+<ins>**🔑 Key Features of Encapsulation:**
 
 - **Data Hiding:**\
 Encapsulation allows you to hide the internal state of an object from the outside world. By declaring member variables as private (or protected), you prevent external code from directly modifying them.
