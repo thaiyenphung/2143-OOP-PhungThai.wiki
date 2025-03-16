@@ -1,3 +1,5 @@
+<ins>**📖 Definition:**
+
 - ***Operator overloading*** allows custom behaviors for operators (`+, -, *, /, ==`, etc.) when used with **user-defined data types** (such as classes and structs). This enhances **code readability and usability**, making objects behave similarly to built-in types.
 - ***Operator overloading*** is a form of a [compile-time polymorphism](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Polymorphism), which means the function to be called is determined at **compile-time**.
 
