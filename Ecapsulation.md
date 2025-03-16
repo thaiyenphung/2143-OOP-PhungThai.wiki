@@ -1,16 +1,19 @@
 <ins>**Definition:**
-> ***Encapsulation*** is one of the core principles of object-oriented programming. It refers to the bundling of data (attributes) and [methods](#class) (functions) that operate on that data into a single unit, or [class](#classes), while restricting direct access to some of the object’s components. This is typically achieved by using [access specifiers](#access-specifiers) like `private, protected, and public`.
+
+- ***Encapsulation*** is one of the core principles of object-oriented programming. It refers to the bundling of data (attributes) and [methods](#class) (functions) that operate on that data into a single unit, or [class](#classes), while restricting direct access to some of the object’s components. This is typically achieved by using [access specifiers](#access-specifiers) like `private, protected, and public`.
 
 <ins>**Key Points of Encapsulation:**
-> - **Data Hiding:**\
+
+- **Data Hiding:**\
 Encapsulation allows you to hide the internal state of an object from the outside world. By declaring member variables as private (or protected), you prevent external code from directly modifying them.
-> - **Controlled Access:**\
+- **Controlled Access:**\
 Through public member functions (getters, setters, or other methods), you provide controlled access to the data. This ensures that any change in the state of an object is done in a controlled and validated manner.
-> - **Modularity and Maintenance:**\
+- **Modularity and Maintenance:**\
 Encapsulation makes your code more modular and easier to maintain. Since the internal implementation is hidden, you can change it without affecting other parts of your code that use the class.
 
 <ins>**Example `code`:**
-> Below is an example where we create a simple Account class that encapsulates its balance. The balance is kept private and can only be modified or accessed through public member functions:
+- Below is an example where we create a simple Account class that encapsulates its balance. The balance is kept private and can only be modified or accessed through public member functions:
+
 ```C++
 #include <iostream>
 using namespace std;
@@ -64,5 +67,7 @@ int main()
 }
 ```
 ---
+
 **References:**
-> https://www.programiz.com/cpp-programming/encapsulation
+
+https://www.programiz.com/cpp-programming/encapsulation
