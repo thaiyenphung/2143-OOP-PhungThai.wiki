@@ -72,7 +72,7 @@ int main()
 <ins>**📖 Definition:**
 - ***Static methods*** in C++ are useful when a function _performs an operation related to the class but does not depend on specific instances (objects of the class)._
 
-<ins>**:key:Key Features of Static Methods:**
+<ins>**:key: Key Features of Static Methods:**
 
 **1. Shared Among All Objects**
 - Unlike instance variables, static methods are _not unique_ to each object.
