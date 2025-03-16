@@ -1,13 +1,17 @@
 <ins>**Definition:**
-> ***Member variables*** are variables defined within a class. They can be [instance variables](#instance-variables) (specific to an object) or [class variables](#class-variables) (shared among all objects of the class).
+
+- ***Member variables*** are variables defined within a class. They can be [instance variables](#instance-variables) (specific to an object) or [class variables](#class-variables) (shared among all objects of the class).
 ---
 
 # Instance Variables
 <ins>**Definition:**
-> ***Instance variables***, also known as member variables or non-static data members, are variables that are associated with a specific object (instance) of a class. Each object of the class has its own independent copy of the instance variables. 
+
+- ***Instance variables***, also known as member variables or non-static data members, are variables that are associated with a specific object (instance) of a class. Each object of the class has its own independent copy of the instance variables. 
 
 **<ins>Example `code`:**
+
 ```c++
+
 class Car 
 {
 private:
@@ -43,7 +47,7 @@ int main()
 
 # Class Variables
 <ins>**Definition:**
-> A ***class variable***, also known as a _static member variable_, is a variable that is shared among all instances (objects) of a class. It contrasts with [instance variables](#instance-variables), where each object has its own separate copy. Class variables are declared using the `static` keyword within the class definition, but outside any member function or constructor.
+- A ***class variable***, also known as a _static member variable_, is a variable that is shared among all instances (objects) of a class. It contrasts with [instance variables](#instance-variables), where each object has its own separate copy. Class variables are declared using the `static` keyword within the class definition, but outside any member function or constructor.
 
 <ins>**Example `code`:**
 
@@ -73,5 +77,7 @@ int Counter::count = 0;
 | These variables are declared without using the static keyword.    | These variables are declared using the keyword static.  |
 | Changes that are made to these variables through one object will not reflect in another object.    | Changes that are made to these variables through one object will reflect in another object.   |
 ---
+
 **References:**
-> https://www.geeksforgeeks.org/difference-between-instance-variable-and-class-variable/
+
+- https://www.geeksforgeeks.org/difference-between-instance-variable-and-class-variable/
