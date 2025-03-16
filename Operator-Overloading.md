@@ -70,7 +70,7 @@ public:
 
 <ins>**Example `code`:**
 
-1. Overloading the `+` Operator Using a Member Function
+1. **Overloading the `+` Operator Using a Member Function**
 
 ```c++
 class Complex 
@@ -106,7 +106,7 @@ int main()
 > This allows **addtion of objects** just like built-in types.
 ---
 
-2. Overloading the `+` Operator Using a `friend` Function
+2. **Overloading the `+` Operator Using a `friend` Function**
 
 ```c++
 class Complex 
