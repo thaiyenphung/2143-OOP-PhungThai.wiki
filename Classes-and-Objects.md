@@ -1,10 +1,10 @@
-<ins>**Definition:**</ins>
+<ins>**📖 Definition:**</ins>
 - A ***class*** is a user-defined data type that acts as a blueprint for creating objects. A class [_encapsulates_](#encapsulation) data members (variables) and [member functions (methods)](#methods) that define the behavior of the object.\
 Classes have [_accessed levels (private, protected, public)_](#access-specifiers) that control what can be accessed and modified outside the class. A class does not allocate memory but is just being defined, but an instance of a class (an object) does allocate memory. 
 
 - An ***object*** is an _instance_ of a class. It represents a real-world entity with unique values for its attributes and can perform actions through methods.
 
-<ins>**Syntax of Class in C++:**
+<ins>**🤖 Syntax of Class in C++:**
 
 ![classes syntax](https://media.geeksforgeeks.org/wp-content/cdn-uploads/Classes-and-Objects-in-C.png)
 ---
