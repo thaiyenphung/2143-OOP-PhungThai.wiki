@@ -6,7 +6,7 @@ Welcome to the Object-Oriented Programming (OOP) Wiki! This wiki provides detail
 ## 📚  Table of Contents
 ### [Classes](#classes)
 ### [Instance Variables](#instance-variables)
-### [Member Variables](#member-variable)
+### [Member Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables)
 ### [Class Variables](#class-variable)
 ### [Static Methods](#static-methods)
 ### [Constructors](#constructors) 
