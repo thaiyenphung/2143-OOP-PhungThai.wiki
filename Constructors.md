@@ -1,7 +1,7 @@
 <ins>**Definition:**
 - A ***constructor*** is a special member function that initializes an object when it is created. It **has the same name as the class** and **does not have a return type (not even void)**. 
 
-- A constructor is different from normal functions in following ways:
+- A ***constructor*** is different from normal functions in following ways:
    - Constructor has same name as the class itself.
    - Default Constructors don’t have input arguments. However, Copy and Parameterized Constructors have input arguments
    - Constructors don’t have return type.
