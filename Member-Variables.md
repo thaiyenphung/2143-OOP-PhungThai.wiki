@@ -3,7 +3,7 @@
 - ***Member variables*** are variables defined within a class. They can be [instance variables](#instance-variables) (specific to an object) or [class variables](#class-variables) (shared among all objects of the class).
 ---
 
-# Instance Variables
+## 1. Instance Variables
 <ins>**📖 Definition:**
 
 - ***Instance variables***, also known as member variables or non-static data members, are variables that are associated with a specific object (instance) of a class. Each object of the class has its own independent copy of the instance variables. 
@@ -45,7 +45,7 @@ int main()
 ```
 ---
 
-# Class Variables
+## 2. Class Variables
 <ins>**📖 Definition:**
 - A ***class variable***, also known as a _static member variable_, is a variable that is shared among all instances (objects) of a class. It contrasts with [instance variables](#instance-variables), where each object has its own separate copy. Class variables are declared using the `static` keyword within the class definition, but outside any member function or constructor.
 
@@ -64,7 +64,7 @@ int Counter::count = 0;
 ```
 ---
 
-# ❗Difference between Instance and Class Variable
+## ❗Difference between Instance and Class Variable
 | Instance Variable | Class Variable |
 | ------------- | ------------- |
 | It is a variable whose value is instance-specific<br>and now shared among instances.   | It is a variable that defines a specific<br> attribute or property for a class.   |
