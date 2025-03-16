@@ -1,7 +1,9 @@
 Welcome to the Object-Oriented Programming (OOP) Wiki!\
 This wiki provides detailed explanations, syntax, and example codes for core OOP concepts in C++. 
 
-**📚  Table of Contents**
+# **📚  Table of Contents**
+
+## **Core OOP Concepts:**
 
 [Classes and Objects](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Classes-and-Objects)
 
@@ -21,3 +23,11 @@ This wiki provides detailed explanations, syntax, and example codes for core OOP
 [Inheritance](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Inheritance)
 
 [Polymorphism](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Polymorphism)
+
+[Method Overloading](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Method-Overloading)
+
+[Operator Overloading](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Operator-Overloading)
+
+---
+
+## Access Control and Scope
