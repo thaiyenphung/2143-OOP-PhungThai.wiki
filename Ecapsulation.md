@@ -63,3 +63,6 @@ int main()
     return 0;
 }
 ```
+---
+**References:**
+> https://www.programiz.com/cpp-programming/encapsulation
