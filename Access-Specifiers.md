@@ -190,3 +190,8 @@ class Derived3 : private Base
 > - `public` inheritance keeps `public` members **public**.
 > - `protected` inheritance **hides public members** (makes them `protected`)
 > - `private` inheritance **hides everything** (make them `private`)
+---
+
+<ins>**Reference:**
+
+https://www.geeksforgeeks.org/access-modifiers-in-c/
