@@ -72,3 +72,6 @@ int Counter::count = 0;
 | It can be accessed directly by calling<br> variable names inside the class.   | It can be accessed by calling with the class name.   |
 | These variables are declared without using the static keyword.    | These variables are declared using the keyword static.  |
 | Changes that are made to these variables through one object will not reflect in another object.    | Changes that are made to these variables through one object will reflect in another object.   |
+---
+**References:**
+https://www.geeksforgeeks.org/difference-between-instance-variable-and-class-variable/
