@@ -53,4 +53,5 @@ int main()
 > - getBrand() → A getter method that retrieves the brand.
 > - display() → A normal instance method that prints details.
 > - Car(string b, int y) → A constructor method used to initialize objects.
-
+---
+## Types of Methods and Its Purposes
