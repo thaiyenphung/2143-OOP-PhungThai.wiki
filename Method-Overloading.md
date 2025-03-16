@@ -14,10 +14,9 @@
 - **Increase Readability:** No need to remember multiple function names for similar operations.
 - **Improves Code Maintainability:** A single function name handles multiple cases.
 - **Encapsulates Related Operations:** Grouping similar operations under one name makes the code easier to understand.
+---
 
-<ins>**Example `code`:**
-
-### 1. Method Overloading Based on Number of Parameters
+## 1. Method Overloading Based on Number of Parameters
 
 ```c++
 class MathOperations 
@@ -51,7 +50,7 @@ int main()
 ```
 ---
 
-### 2. Method Overloading Based on Data Types
+## 2. Method Overloading Based on Data Types
 
 ```c++
 class PrintData
@@ -84,7 +83,7 @@ int main()
 > The function name **remains the same**, but **different data types** of parameter distinguish them. 
 ---
 
-### 3. Methods Overloading with Different Parameter Order
+## 3. Methods Overloading with Different Parameter Order
 
 ```c++
 class Demo 
@@ -118,7 +117,7 @@ Double: 3.5, Integer: 7
 ```
 ---
 
-### 4. Method Overloading Using Default Arguments
+## 4. Method Overloading Using Default Arguments
 
 ```c++
 class Message 
@@ -147,7 +146,7 @@ Hello, Alice!
 ```
 ---
 
-### 5. Method Overloading and `const` Modifier
+## 5. Method Overloading and `const` Modifier
 
 ```c++
 class Example 
