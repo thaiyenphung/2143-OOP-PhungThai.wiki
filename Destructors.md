@@ -1,8 +1,8 @@
-<ins>**Definition:**
+<ins>**📖 Definition:**
 
 - A **destructor** is a special function in C++ that is automatically called when an object **goes out of scope** or is explicitly *deleted*. It is used for **clean up operations** such as **deallocating memory, closing files, or releasing resources.**
 
-<ins>**Key Features of a Destructor:**
+<ins>**:key: Key Features of a Destructor:**
 
 - Same name as the class but prefixed with `~`
 - No parameters and no return type
