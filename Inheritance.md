@@ -1,5 +1,5 @@
 <ins>**📖 Definition:**
-- ***Inheritance*** allows a new class (called a **[subclass](#subclass)** or **derived class**) to acquire properties and behaviors from an existing class (**[superclass](#superclass)** or parent). This promotes code reusability and hierarchy structuring. 
+- ***Inheritance*** allows a new class (called a [subclass](#Subclass) or **derived class**) to acquire properties and behaviors from an existing class ([superclass](#Superclass) or parent). This promotes code reusability and hierarchy structuring. 
    - Subclass can reuse the data and methods of the superclass.
    - Changes made in the superclass will automatically apply to the superclass.
 ---
