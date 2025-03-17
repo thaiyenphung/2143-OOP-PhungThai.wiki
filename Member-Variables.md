@@ -64,7 +64,7 @@ int Counter::count = 0;
 ```
 ---
 
-## ❗Difference between Instance and Class Variable
+## 📌 Difference between Instance and Class Variable
 | Instance Variable | Class Variable |
 | ------------- | ------------- |
 | It is a variable whose value is instance-specific<br>and now shared among instances.   | It is a variable that defines a specific<br> attribute or property for a class.   |
