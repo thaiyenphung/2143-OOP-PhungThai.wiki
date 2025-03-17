@@ -134,14 +134,14 @@ int main()
 id_protected is: 81
 ```
 
-## Default Access Specifier
+## 👉 Default Access Specifier
 
 > [!Note]
 > If you **do not specify** an access specifier, **default access is applied**:
 > - **In a `class`**: default is `private`
 > - **Iin a `struct`**: default is `public`
 
-## Access Specifiers in Inheritance
+## 👉 Access Specifiers in Inheritance
 
 - When inheriting a class, the **base class access specifier** determines how members are inherited.
 
