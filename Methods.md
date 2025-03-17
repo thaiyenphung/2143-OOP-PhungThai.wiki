@@ -54,7 +54,7 @@ int main()
 > - display() → A normal instance method that prints details.
 > - Car(string b, int y) → A constructor method used to initialize objects.
 ---
-# Types of Methods and Its Purposes
+# 📌 Types of Methods and Its Purposes
 | Method Type | Purpose |
 |-------------|---------|
 |Instance Methods| Operate on objects|
