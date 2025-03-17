@@ -17,7 +17,7 @@
    - Override existing methods.
 ---
 
-## 🤖 Syntax of Inheritance in C++
+# 🤖 Syntax of Inheritance in C++
 
 <img src= "https://www.programiz.com/sites/tutorial2program/files/cpp-function-overriding.png" width="400" height="500">
 
