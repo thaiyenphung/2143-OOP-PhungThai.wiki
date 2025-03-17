@@ -145,7 +145,7 @@ id_protected is: 81
 
 - When inheriting a class, the **base class access specifier** determines how members are inherited.
 
-### ♦️ Inheritance Access Table
+### 📌 Inheritance Access Table
 
 |Base Class Member| Inherited as `public`| Inhertied as `protected`| Inherited as `private`|
 |----|-----|-----|-----|
