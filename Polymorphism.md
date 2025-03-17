@@ -1,7 +1,7 @@
 <ins>**📖 Definition:**
 - ***Polymorphism*** means "many forms" and refers to the ability of different classes to respond to the same method call in a way appropriate to their type. 
 
-- There are two primary types of polymorphism:
+# 📍 Two primary types of polymorphism
 
 ## 1. **Compile-Time Polymorphism (Static Polymorphism):**
    - Achieved through method overloading (same method name with different parameter lists) and [operator overloading](#operator-overloading). The decision about which method to call its made at compile time.
