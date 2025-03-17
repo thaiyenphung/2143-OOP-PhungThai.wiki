@@ -24,7 +24,7 @@ Complex c3 = c1 + c2;  // Using overloaded '+' operator
 > The overloaded `+` operator makes the code **cleaner and more intuitive**.
 ---
 
-# Types of Operator Overloading
+# 📌 Types of Operator Overloading
 ## 1. Unary Operators (operate on a single operand)
 |Operator|Name|
 |------|----|
@@ -145,7 +145,7 @@ int main()
 > This allows `+` to work even when the **left operand is NOT an object**.
 ---
 
-# Operators That Cannot Be Overloaded
+# ❗Operators That Cannot Be Overloaded
 > [!Caution]
 > Some operators cannot be overloaded in C++ because they are fundamental to the language.
 
