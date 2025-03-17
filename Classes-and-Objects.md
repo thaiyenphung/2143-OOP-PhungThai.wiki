@@ -4,7 +4,7 @@ Classes have [_accessed levels (private, protected, public)_](#access-specifiers
 
 - An ***object*** is an _instance_ of a class. It represents a real-world entity with unique values for its attributes and can perform actions through methods.
 
-<ins>**🤖 Syntax of Class in C++:**
+## 🤖 Syntax of Class in C++
 
 ![classes syntax](https://media.geeksforgeeks.org/wp-content/cdn-uploads/Classes-and-Objects-in-C.png)
 ---
