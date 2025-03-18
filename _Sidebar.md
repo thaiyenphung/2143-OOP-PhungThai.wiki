@@ -31,4 +31,4 @@
 
 [Access Specifiers](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Access-Specifiers)
 
-[Friends](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Friends)
+[Friends](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Friends) not complete 
