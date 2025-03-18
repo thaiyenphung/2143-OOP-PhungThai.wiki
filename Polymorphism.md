@@ -85,6 +85,8 @@ int main()
 
 <img src="https://images.tpointtech.com/cpp/images/cpp-polymorphism.png" width="500" height="300">
 
+---
+
 <ins>**Example `code`**:
 
 ### 🌱 Method Overriding (`virtual` Functions)
