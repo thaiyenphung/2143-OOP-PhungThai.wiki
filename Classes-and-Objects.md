@@ -1,6 +1,6 @@
 <ins>**📖 Definition:**</ins>
 ## Classes
-- A ***class*** is a user-defined data type that acts as a blueprint for creating objects. A class [encapsulates](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Ecapsulation) data members (variables) and [member functions (methods)](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Methods)that define the behavior of the object.\
+- A ***class*** is a user-defined data type that acts as a blueprint for creating objects. A class [encapsulates](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Ecapsulation) data members (variables) and [member functions (methods)](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Methods) that define the behavior of the object.\
 Classes have [accessed levels (private, protected, public)](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Access-Specifiers) that control what can be accessed and modified outside the class. A class does not allocate memory but is just being defined, but an instance of a class (an object) does allocate memory. 
 
 ## Objects
