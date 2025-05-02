@@ -5,11 +5,11 @@
 [Classes and Objects](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Classes-and-Objects)
 
 [Member Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables)
-- [Instance Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables)
-- [Class Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables)
+- [Instance Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables#1-instance-variables)
+- [Class Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables#2-class-variables)
 
 [Methods](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Methods)
-- [Static Methods](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Methods)
+- [Static Methods](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Methods#-static-methods)
 
 [Constructors](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Constructors) 
 
