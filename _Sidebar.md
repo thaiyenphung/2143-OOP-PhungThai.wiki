@@ -18,6 +18,7 @@
 [Encapsulation](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Ecapsulation)
 
 [Inheritance](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Inheritance)
+- [Multiple Inheritance](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Inheritance#multiple-inheritance)
 
 [Polymorphism](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Polymorphism)
 
@@ -33,4 +34,4 @@
 
 [Access Specifiers](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Access-Specifiers)
 
-[Friends](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Friends) not complete 
+[Friends](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Friends) 
