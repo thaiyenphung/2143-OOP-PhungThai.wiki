@@ -25,6 +25,8 @@
 
 [Operator Overloading](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Operator-Overloading)
 
+[Function Overloading](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Function-Overloading)
+
 ---
 
 ## Access Control and Scope
