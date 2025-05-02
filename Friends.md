@@ -107,4 +107,5 @@ Secret Data: 42
    - If `classA` is a friend of `classB`, and `classB` is a friend of `classC`, `classA` does not automatically become a friend of `classC`.
 ---
 
-# `friend` functions in Templates
+<ins>**Reference:**
+https://www.geeksforgeeks.org/friend-class-function-cpp/
