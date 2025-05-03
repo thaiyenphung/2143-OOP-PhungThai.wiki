@@ -4,6 +4,14 @@
 - Abstract class supports [polymorphism](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Polymorphism) and **flexibility**
 > [!Note]
 > A class becomes abstract when it contains at least **one pure virtual function**
+
+🔑 <ins>**Key Features of an Abstract Class:**
+- Contains **at least one pure virtual function** (declared using `= 0`)
+- **Cannot be instantiated**
+- Used to define a common interface
+- Support **polymorphism**
+- Can include regular **methods** and **data members**
+- Can have **constructors** and **destructors**
 ---
 
 ## 📌 What is a Pure Virtual Function?
