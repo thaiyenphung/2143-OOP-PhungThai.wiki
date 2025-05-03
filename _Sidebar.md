@@ -28,6 +28,10 @@
 
 [Function Overloading](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Function-Overloading)
 
+[Abstract Class & Method](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Abstract-Classes-&-Methods)
+
+[Virtual Function (Dynamic Dispatch)](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Virtual-Function-(Dynamic-Dispatch))
+
 ---
 
 ## Object Relationships and Design Principles
