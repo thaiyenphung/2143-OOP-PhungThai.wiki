@@ -30,6 +30,12 @@
 
 ---
 
+## Object Relationships and Design Principles
+
+[Composition vs. Aggregation](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Composition-vs.-Aggregation)
+
+---
+
 ## Access Control and Scope
 
 [Access Specifiers](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Access-Specifiers)
