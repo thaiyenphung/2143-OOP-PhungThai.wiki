@@ -2,14 +2,14 @@
 
 - ***Methods overloading*** (also called ***function overloading***) is a feature of C++ [Polymorphism](insert link) that allows multiple functions in the same class to have the **same name** but **different parameter** (number or type of arguments).
 
-<ins>**:key: Key Features of Method Overloading:**
+🔑 <ins>**Key Features of Method Overloading:**
 
 - Functions must have the **same name**
 - Functions must have **different parameters (different number or types of parameters).**
 - Functions can **return different types**,but the return type alone **cannot** differentiate overloaded function.
 - Overloaded functions are resolved at **compile time (Compile-time polymorphism)**.
 
-<ins>**💭  Why Use Function Overloading?**
+## ❓Why Use Function Overloading?
 
 - **Increase Readability:** No need to remember multiple function names for similar operations.
 - **Improves Code Maintainability:** A single function name handles multiple cases.
