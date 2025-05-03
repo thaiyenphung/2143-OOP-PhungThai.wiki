@@ -1,5 +1,6 @@
-Welcome to the Object-Oriented Programming (OOP) Wiki!\
-This wiki provides detailed explanations, syntax, and example codes for core OOP concepts in C++. 
+### Welcome to the Object-Oriented Programming (OOP) Wiki!
+#### This wiki provides detailed explanations, syntax, and example codes for core OOP concepts in C++. 
+---
 
 # **📚  Table of Contents**
 
@@ -8,11 +9,11 @@ This wiki provides detailed explanations, syntax, and example codes for core OOP
 [Classes and Objects](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Classes-and-Objects)
 
 [Member Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables)
-- [Instance Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables)
-- [Class Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables)
+- [Instance Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables#1-instance-variables)
+- [Class Variables](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Member-Variables#2-class-variables)
 
 [Methods](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Methods)
-- [Static Methods](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Methods)
+- [Static Methods](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Methods#-static-methods)
 
 [Constructors](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Constructors) 
 
@@ -21,6 +22,7 @@ This wiki provides detailed explanations, syntax, and example codes for core OOP
 [Encapsulation](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Ecapsulation)
 
 [Inheritance](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Inheritance)
+- [Multiple Inheritance](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Inheritance#multiple-inheritance)
 
 [Polymorphism](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Polymorphism)
 
@@ -28,6 +30,22 @@ This wiki provides detailed explanations, syntax, and example codes for core OOP
 
 [Operator Overloading](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Operator-Overloading)
 
+[Function Overloading](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Function-Overloading)
+
+[Abstract Class & Method](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Abstract-Classes-&-Methods)
+
+[Virtual Function (Dynamic Dispatch)](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Virtual-Function-(Dynamic-Dispatch))
+
+---
+
+## Object Relationships and Design Principles
+
+[Composition vs. Aggregation](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Composition-vs.-Aggregation)
+
 ---
 
 ## Access Control and Scope
+
+[Access Specifiers](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Access-Specifiers)
+
+[Friends](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Friends) 
