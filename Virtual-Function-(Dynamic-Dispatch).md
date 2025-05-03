@@ -4,6 +4,15 @@
 - This behavior is called **dynamic dispatch** or **runtime polymorphism**
 ---
 
+🔑 <ins>**Key Features of Virtual Function:**
+- Declared using the `virtual` keyword in the **base class**
+- Enables **runtime polymorphism**
+- Lets **derived class override** base class behavior
+- When called through a base class **pointer/reference**, the derived version is executed
+- Can be overridden using `override` keyword (optional but recommended). If **not overridden**, the base class version is used
+- Can be made pure virtual (`= 0`) to create an abstract class
+---
+
 # 🤖 Syntax:
 ```c++
 class Base {
