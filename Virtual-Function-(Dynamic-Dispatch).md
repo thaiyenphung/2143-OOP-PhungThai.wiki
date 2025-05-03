@@ -1,9 +1,10 @@
-## What is a Virtual Function?
+# What is a Virtual Function?
 - A **virtual function** in C++ is a function that is **declared in a base class** and is meant to be **overridden** in derived classes.
 - When we call a virtual function **through a base class pointer or reference**, the **actual function that runs is based on the object's real type**, not the pointer type.
 - This behavior is called **dynamic dispatch** or **runtime polymorphism**
+---
 
-## 🤖 Syntax
+# 🤖 Syntax:
 ```c++
 class Base {
 public:
@@ -26,7 +27,7 @@ int main() {
 ```
 - Even though `b` is a `Base*`, the `Derived` version of `speak()` is called because `speak()` is **virtual**
 
-### ❌ Without `virtual`
+## ❌ Without `virtual`
 - If `virtual` is not used, then the function is chosen at **compile time**, **based on the type of pointer**, this is **static dispatch**
 ```c++
 class Base {
