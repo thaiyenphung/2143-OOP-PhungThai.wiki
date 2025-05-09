@@ -46,6 +46,8 @@
 
 ## Access Control and Scope
 
+[Public / Privated / Protected](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Public--%E2%80%90--Private--%E2%80%90--Protected)
+
 [Access Specifiers](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Access-Specifiers)
 
 [Friends](https://github.com/thaiyenphung/2143-OOP-PhungThai/wiki/Friends) 
