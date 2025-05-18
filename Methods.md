@@ -142,14 +142,14 @@ int main()
 ```
 
 <ins>**Explanation:**
-> 1. **static int totalCars;**
->    - Declares totalCars as a static member.
+> 1. **`static int totalCars;`**
+>    - Declares `totalCars` as a static member.
 >    - Shared among all objects.
-> 2. **int Car::totalCars = 0;**
+> 2. **`int Car::totalCars = 0;`**
 >    - Static data members must be initialized outside the class.
->    - totalCars++ in the constructor
->    - Every time a Car object is created, totalCars increases.
-> 4. **Accessing totalCars via Car::getTotalCars()**
+>    - `totalCars++` in the constructor
+>    - Every time a `Car` object is created, `totalCars` increases.
+> 4. **Accessing totalCars via `Car::getTotalCars()`**
 >    - We call it without creating an object because it belongs to the class.
 ---
 
