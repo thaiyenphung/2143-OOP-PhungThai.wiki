@@ -94,7 +94,7 @@ int main()
 Secret Data: 42
 ```
 
-> This demonstrate that `TrustedClass` has access to private members of `SecretClass` due to the `friend` declaration.
+> This demonstrates that `TrustedClass` has access to private members of `SecretClass` due to the `friend` declaration.
 ---
 
 # 🧑‍🤝‍🧑 Friendship Rules
@@ -108,4 +108,5 @@ Secret Data: 42
 ---
 
 <ins>**Reference:**
+
 https://www.geeksforgeeks.org/friend-class-function-cpp/
